@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stone Boutique Motel | Eat. Drink. Stay.</title>
+
+<style>
+:root {
+    --bg-color: #1a1a1a;
+    --text-color: #f0f0f0;
+    --accent-color: #ff4757;
+    --secondary-color: #2f3542;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #000;
+    position: fixed;
+    width: 100%;
+}
+
+.logo { font-weight: bold; }
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: black;
+}
+
+.hero h1 { font-size: 3rem; }
+
+.section { padding: 80px 20px; }
+
+h2 { text-align: center; margin-bottom: 40px; }
+
+.menu-category { margin-bottom: 40px; }
+
+.menu-category h3 {
+    color: var(--accent-color);
+    border-bottom: 1px solid #333;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #333;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #000;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Stone Boutique Motel</div>
+</nav>
+
+<section class="hero">
+<h1>Eat • Drink • Relax</h1>
+</section>
+
+<section class="section">
+<h2>Food Menu</h2>
+
+<div class="menu-category">
+<h3>Salads</h3>
+<div class="menu-item">Avocado Salad <span>6,000</span></div>
+<div class="menu-item">Chef Salad <span>10,000</span></div>
+<div class="menu-item">Mixed Salad <span>6,000</span></div>
+<div class="menu-item">Stone Boutique Salad <span>8,000</span></div>
+<div class="menu-item">Kachumbari <span>5,000</span></div>
+</div>
+
+<div class="menu-category">
+<h3>Main Dishes</h3>
+<div class="menu-item">Chicken Curry <span>12,000</span></div>
+<div class="menu-item">Beef Stroganoff <span>12,000</span></div>
+<div class="menu-item">Goat Stew <span>10,000</span></div>
+<div class="menu-item">Beef Stew <span>8,000</span></div>
+<div class="menu-item">Fried Tilapia <span>12,000</span></div>
+</div>
+
+<div class="menu-category">
+<h3>Pizza & Burgers</h3>
+<div class="menu-item">Stone Boutique Pizza <span>10,000</span></div>
+<div class="menu-item">Hawaiian Pizza <span>10,000</span></div>
+<div class="menu-item">Chicken Burger <span>8,000</span></div>
+<div class="menu-item">Beef Burger <span>8,000</span></div>
+</div>
+
+<div class="menu-category">
+<h3>BBQ</h3>
+<div class="menu-item">Whole Chicken BBQ <span>20,000</span></div>
+<div class="menu-item">Beef Brochette <span>4,000</span></div>
+<div class="menu-item">Goat Brochette <span>2,000</span></div>
+</div>
+
+<div class="menu-category">
+<h3>Sides & Dessert</h3>
+<div class="menu-item">French Fries <span>3,000</span></div>
+<div class="menu-item">Rice <span>3,000</span></div>
+<div class="menu-item">Fruit Salad <span>7,000</span></div>
+<div class="menu-item">Pancake <span>6,000</span></div>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Drinks Menu</h2>
+
+<div class="menu-category">
+<h3>Soft Drinks</h3>
+<div class="menu-item">Fanta <span>1,500</span></div>
+<div class="menu-item">Red Bull <span>5,000</span></div>
+<div class="menu-item">Water <span>1,000</span></div>
+</div>
+
+<div class="menu-category">
+<h3>Juices</h3>
+<div class="menu-item">Mango Juice <span>6,000</span></div>
+<div class="menu-item">Passion Juice <span>7,000</span></div>
+<div class="menu-item">Pineapple Juice <span>6,000</span></div>
+</div>
+
+<div class="menu-category">
+<h3>Hot Drinks</h3>
+<div class="menu-item">Coffee <span>4,000</span></div>
+<div class="menu-item">Cappuccino <span>5,000</span></div>
+<div class="menu-item">Tea <span>3,000</span></div>
+</div>
+
+<div class="menu-category">
+<h3>Alcohol</h3>
+<div class="menu-item">Heineken <span>2,500</span></div>
+<div class="menu-item">Skol Lager <span>2,000</span></div>
+<div class="menu-item">Guinness <span>3,500</span></div>
+<div class="menu-item">Hennessy VSOP <span>250,000</span></div>
+<div class="menu-item">Moet Chandon <span>220,000</span></div>
+</div>
+
+</section>
+
+<footer>
+© 2026 Stone Boutique Motel
+</footer>
+
+</body>
+</html>
